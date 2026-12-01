@@ -1,0 +1,427 @@
+﻿order_id,order_date,payment_method,order_source,category,order_value,is_returned,predicted_return_prob,predicted_label,risk_level
+ORD-001484,2026-03-01 02:13:15,COD,Shopee,Điện tử & Phụ kiện,3594000,1,0.4557,0,Trung bình
+ORD-001485,2026-03-01 15:00:26,COD,TikTok Shop,Mẹ & Bé,1163000,0,0.6035,1,Trung bình
+ORD-001486,2026-03-02 03:47:37,COD,Website,Nhà cửa & Đời sống,1822000,0,0.3103,0,Thấp
+ORD-001487,2026-03-02 16:34:48,COD,Mobile App,Thực phẩm & Đồ uống,459000,0,0.5365,1,Trung bình
+ORD-001488,2026-03-03 05:21:59,COD,Shopee,Thời trang Nữ,350000,0,0.6813,1,Cao
+ORD-001489,2026-03-03 18:09:10,COD,Shopee,Thực phẩm & Đồ uống,455000,0,0.5397,1,Trung bình
+ORD-001490,2026-03-04 06:56:21,VNPay,Website,Mẹ & Bé,710000,0,0.3583,0,Thấp
+ORD-001491,2026-03-04 19:43:32,Chuyển khoản,Shopee,Thể thao & Du lịch,682000,0,0.3646,0,Thấp
+ORD-001492,2026-03-05 08:30:43,MoMo,TikTok Shop,Mỹ phẩm & Chăm sóc da,351000,1,0.4854,0,Trung bình
+ORD-001493,2026-03-05 21:17:54,ZaloPay,TikTok Shop,Điện tử & Phụ kiện,6573000,0,0.3658,0,Thấp
+ORD-001494,2026-03-06 10:05:05,COD,Shopee,Thể thao & Du lịch,646000,0,0.4476,0,Trung bình
+ORD-001495,2026-03-06 22:52:16,VNPay,Website,Thời trang Nam,228000,0,0.413,0,Trung bình
+ORD-001496,2026-03-07 11:39:27,COD,TikTok Shop,Mỹ phẩm & Chăm sóc da,1294000,1,0.7597,1,Cao
+ORD-001497,2026-03-08 00:26:38,MoMo,TikTok Shop,Nhà cửa & Đời sống,3382000,0,0.5794,1,Trung bình
+ORD-001498,2026-03-08 13:13:49,COD,Shopee,Thời trang Nữ,966000,0,0.745,1,Cao
+ORD-001502,2026-03-10 16:22:33,MoMo,Shopee,Mỹ phẩm & Chăm sóc da,351000,0,0.561,1,Trung bình
+ORD-001503,2026-03-11 05:09:44,MoMo,TikTok Shop,Mỹ phẩm & Chăm sóc da,100000,1,0.6152,1,Trung bình
+ORD-001504,2026-03-11 17:56:55,COD,Website,Nhà cửa & Đời sống,2020000,0,0.4841,0,Trung bình
+ORD-001505,2026-03-12 06:44:06,COD,Shopee,Thể thao & Du lịch,1108000,1,0.4064,0,Trung bình
+ORD-001506,2026-03-12 19:31:17,COD,Mobile App,Thời trang Nam,699000,1,0.6302,1,Trung bình
+ORD-001508,2026-03-13 21:05:39,MoMo,TikTok Shop,Thời trang Nam,237000,0,0.3764,0,Thấp
+ORD-001509,2026-03-14 09:52:50,ZaloPay,Facebook,Mẹ & Bé,360000,0,0.4248,0,Trung bình
+ORD-001510,2026-03-14 22:40:01,MoMo,Shopee,Thể thao & Du lịch,368000,0,0.2795,0,Thấp
+ORD-001511,2026-03-15 11:27:12,VNPay,Shopee,Nhà cửa & Đời sống,2143000,0,0.2955,0,Thấp
+ORD-001512,2026-03-16 00:14:23,COD,Website,Thể thao & Du lịch,2596000,0,0.4747,0,Trung bình
+ORD-001513,2026-03-16 13:01:34,COD,Website,Thực phẩm & Đồ uống,196000,0,0.5954,1,Trung bình
+ORD-001514,2026-03-17 01:48:45,COD,Website,Mỹ phẩm & Chăm sóc da,753000,0,0.7245,1,Cao
+ORD-001516,2026-03-18 03:23:07,MoMo,Shopee,Mẹ & Bé,1456000,0,0.449,0,Trung bình
+ORD-001517,2026-03-18 16:10:18,COD,TikTok Shop,Thời trang Nam,1162000,0,0.7595,1,Cao
+ORD-001518,2026-03-19 04:57:29,MoMo,Shopee,Thực phẩm & Đồ uống,1103000,0,0.5189,1,Trung bình
+ORD-001520,2026-03-20 06:31:51,COD,TikTok Shop,Thời trang Nam,759000,0,0.6573,1,Cao
+ORD-001521,2026-03-20 19:19:02,MoMo,Shopee,Mỹ phẩm & Chăm sóc da,703000,0,0.587,1,Trung bình
+ORD-001522,2026-03-21 08:06:13,MoMo,Shopee,Nhà cửa & Đời sống,1161000,0,0.3064,0,Thấp
+ORD-001523,2026-03-21 20:53:24,COD,Shopee,Mỹ phẩm & Chăm sóc da,611000,0,0.5954,1,Trung bình
+ORD-001524,2026-03-22 09:40:35,MoMo,TikTok Shop,Thực phẩm & Đồ uống,1767000,0,0.4051,0,Trung bình
+ORD-001525,2026-03-22 22:27:46,ZaloPay,Mobile App,Thể thao & Du lịch,360000,0,0.3258,0,Thấp
+ORD-001526,2026-03-23 11:14:57,VNPay,Shopee,Mẹ & Bé,578000,1,0.2045,0,Thấp
+ORD-001527,2026-03-24 00:02:08,COD,TikTok Shop,Thời trang Nam,843000,0,0.6856,1,Cao
+ORD-001529,2026-03-25 01:36:30,ZaloPay,Website,Thời trang Nữ,635000,0,0.4937,0,Trung bình
+ORD-001530,2026-03-25 14:23:41,COD,TikTok Shop,Thời trang Nam,427000,1,0.788,1,Cao
+ORD-001532,2026-03-26 15:58:03,COD,Shopee,Thời trang Nữ,993000,0,0.7423,1,Cao
+ORD-001533,2026-03-27 04:45:14,MoMo,Shopee,Nhà cửa & Đời sống,1547000,0,0.3426,0,Thấp
+ORD-001535,2026-03-28 06:19:37,ZaloPay,Shopee,Thể thao & Du lịch,2302000,0,0.2131,0,Thấp
+ORD-001537,2026-03-29 07:53:59,COD,Shopee,Nhà cửa & Đời sống,3798000,0,0.4362,0,Trung bình
+ORD-001539,2026-03-30 09:28:21,COD,Website,Thực phẩm & Đồ uống,432000,0,0.5476,1,Trung bình
+ORD-001540,2026-03-30 22:15:32,VNPay,Shopee,Thời trang Nam,925000,0,0.37,0,Thấp
+ORD-001541,2026-03-31 11:02:43,MoMo,Shopee,Điện tử & Phụ kiện,810000,0,0.2041,0,Thấp
+ORD-001542,2026-03-31 23:49:54,Chuyển khoản,TikTok Shop,Nhà cửa & Đời sống,1872000,0,0.4251,0,Trung bình
+ORD-001543,2026-04-01 12:37:05,ZaloPay,Shopee,Thời trang Nam,183000,0,0.5401,1,Trung bình
+ORD-001544,2026-04-02 01:24:16,COD,Shopee,Thực phẩm & Đồ uống,265000,0,0.5194,1,Trung bình
+ORD-001545,2026-04-02 14:11:27,MoMo,Website,Mỹ phẩm & Chăm sóc da,2758000,0,0.5667,1,Trung bình
+ORD-001546,2026-04-03 02:58:38,VNPay,Shopee,Mỹ phẩm & Chăm sóc da,440000,0,0.5002,1,Trung bình
+ORD-001547,2026-04-03 15:45:49,VNPay,Website,Mỹ phẩm & Chăm sóc da,303000,0,0.4151,0,Trung bình
+ORD-001548,2026-04-04 04:33:00,COD,Website,Thể thao & Du lịch,2853000,0,0.4408,0,Trung bình
+ORD-001549,2026-04-04 17:20:11,MoMo,Shopee,Thể thao & Du lịch,189000,0,0.263,0,Thấp
+ORD-001550,2026-04-05 06:07:22,Chuyển khoản,Shopee,Thể thao & Du lịch,2326000,0,0.2566,0,Thấp
+ORD-001553,2026-04-06 20:28:55,COD,Shopee,Thực phẩm & Đồ uống,303000,0,0.5589,1,Trung bình
+ORD-001554,2026-04-07 09:16:06,COD,Website,Thực phẩm & Đồ uống,505000,0,0.5032,1,Trung bình
+ORD-001555,2026-04-07 22:03:17,COD,TikTok Shop,Thời trang Nam,622000,1,0.6463,1,Trung bình
+ORD-001557,2026-04-08 23:37:39,Chuyển khoản,Website,Thời trang Nam,706000,0,0.5029,1,Trung bình
+ORD-001558,2026-04-09 12:24:50,COD,Shopee,Điện tử & Phụ kiện,8177000,0,0.4575,0,Trung bình
+ORD-001559,2026-04-10 01:12:01,MoMo,Website,Thực phẩm & Đồ uống,568000,0,0.3689,0,Thấp
+ORD-001560,2026-04-10 13:59:12,MoMo,Shopee,Thời trang Nữ,524000,0,0.3849,0,Thấp
+ORD-001563,2026-04-12 04:20:45,MoMo,Website,Thời trang Nam,789000,0,0.4196,0,Trung bình
+ORD-001564,2026-04-12 17:07:56,VNPay,Website,Thực phẩm & Đồ uống,411000,1,0.3796,0,Thấp
+ORD-001565,2026-04-13 05:55:07,MoMo,Mobile App,Thời trang Nữ,302000,1,0.5918,1,Trung bình
+ORD-001566,2026-04-13 18:42:18,COD,Mobile App,Mỹ phẩm & Chăm sóc da,796000,1,0.7608,1,Cao
+ORD-001567,2026-04-14 07:29:29,MoMo,Shopee,Thể thao & Du lịch,2596000,1,0.3855,0,Thấp
+ORD-001568,2026-04-14 20:16:40,VNPay,TikTok Shop,Mẹ & Bé,257000,0,0.359,0,Thấp
+ORD-001569,2026-04-15 09:03:51,VNPay,Facebook,Thực phẩm & Đồ uống,126000,0,0.3809,0,Thấp
+ORD-001570,2026-04-15 21:51:02,COD,TikTok Shop,Thể thao & Du lịch,1352000,0,0.5988,1,Trung bình
+ORD-001571,2026-04-16 10:38:13,COD,TikTok Shop,Điện tử & Phụ kiện,4150000,0,0.481,0,Trung bình
+ORD-001572,2026-04-16 23:25:24,ZaloPay,Shopee,Nhà cửa & Đời sống,1787000,0,0.3429,0,Thấp
+ORD-001573,2026-04-17 12:12:35,COD,Website,Thời trang Nam,465000,0,0.585,1,Trung bình
+ORD-001574,2026-04-18 00:59:46,MoMo,Shopee,Thể thao & Du lịch,1033000,0,0.3467,0,Thấp
+ORD-001575,2026-04-18 13:46:57,Chuyển khoản,TikTok Shop,Điện tử & Phụ kiện,134000,1,0.3942,0,Thấp
+ORD-001576,2026-04-19 02:34:08,COD,TikTok Shop,Nhà cửa & Đời sống,1154000,0,0.5203,1,Trung bình
+ORD-001577,2026-04-19 15:21:19,MoMo,TikTok Shop,Mỹ phẩm & Chăm sóc da,745000,0,0.6485,1,Trung bình
+ORD-001578,2026-04-20 04:08:30,ZaloPay,TikTok Shop,Điện tử & Phụ kiện,4102000,1,0.3606,0,Thấp
+ORD-001579,2026-04-20 16:55:41,Chuyển khoản,Mobile App,Thời trang Nữ,817000,0,0.502,1,Trung bình
+ORD-001580,2026-04-21 05:42:52,MoMo,Shopee,Điện tử & Phụ kiện,3090000,0,0.3108,0,Thấp
+ORD-001582,2026-04-22 07:17:14,COD,Mobile App,Thực phẩm & Đồ uống,70000,0,0.6161,1,Trung bình
+ORD-001583,2026-04-22 20:04:25,MoMo,Website,Thể thao & Du lịch,3081000,0,0.2691,0,Thấp
+ORD-001584,2026-04-23 08:51:36,VNPay,TikTok Shop,Thể thao & Du lịch,1198000,0,0.3132,0,Thấp
+ORD-001585,2026-04-23 21:38:47,Thẻ tín dụng,TikTok Shop,Nhà cửa & Đời sống,674000,0,0.2267,0,Thấp
+ORD-001587,2026-04-24 23:13:09,COD,Mobile App,Thực phẩm & Đồ uống,686000,0,0.5135,1,Trung bình
+ORD-001589,2026-04-26 00:47:31,ZaloPay,TikTok Shop,Thời trang Nữ,504000,0,0.5415,1,Trung bình
+ORD-001590,2026-04-26 13:34:42,COD,Shopee,Thời trang Nam,1313000,1,0.507,1,Trung bình
+ORD-001594,2026-04-28 16:43:26,COD,TikTok Shop,Nhà cửa & Đời sống,1329000,1,0.5217,1,Trung bình
+ORD-001595,2026-04-29 05:30:37,ZaloPay,TikTok Shop,Nhà cửa & Đời sống,1357000,0,0.4128,0,Trung bình
+ORD-001596,2026-04-29 18:17:48,VNPay,Mobile App,Thể thao & Du lịch,673000,0,0.3116,0,Thấp
+ORD-001597,2026-04-30 07:04:59,COD,Facebook,Thời trang Nam,1078000,0,0.6152,1,Trung bình
+ORD-001598,2026-04-30 19:52:10,COD,TikTok Shop,Thời trang Nữ,1035000,1,0.7404,1,Cao
+ORD-001600,2026-05-01 21:26:32,COD,Mobile App,Thời trang Nữ,850000,0,0.634,1,Trung bình
+ORD-001601,2026-05-02 10:13:44,ZaloPay,TikTok Shop,Nhà cửa & Đời sống,626000,0,0.3836,0,Thấp
+ORD-001602,2026-05-02 23:00:55,COD,Shopee,Thực phẩm & Đồ uống,77000,0,0.3862,0,Thấp
+ORD-001603,2026-05-03 11:48:06,COD,Shopee,Mỹ phẩm & Chăm sóc da,247000,1,0.6296,1,Trung bình
+ORD-001604,2026-05-04 00:35:17,Chuyển khoản,TikTok Shop,Nhà cửa & Đời sống,1935000,1,0.3416,0,Thấp
+ORD-001605,2026-05-04 13:22:28,COD,Shopee,Thời trang Nam,133000,0,0.6754,1,Cao
+ORD-001606,2026-05-05 02:09:39,COD,Shopee,Thời trang Nữ,2414000,0,0.4911,0,Trung bình
+ORD-001607,2026-05-05 14:56:50,MoMo,Website,Thời trang Nam,647000,1,0.4706,0,Trung bình
+ORD-001608,2026-05-06 03:44:01,COD,TikTok Shop,Thể thao & Du lịch,5637000,0,0.584,1,Trung bình
+ORD-001609,2026-05-06 16:31:12,Thẻ tín dụng,Mobile App,Mẹ & Bé,3744000,1,0.3,0,Thấp
+ORD-001611,2026-05-07 18:05:34,COD,Mobile App,Mẹ & Bé,341000,0,0.5806,1,Trung bình
+ORD-001612,2026-05-08 06:52:45,COD,TikTok Shop,Nhà cửa & Đời sống,3078000,0,0.647,1,Trung bình
+ORD-001613,2026-05-08 19:39:56,COD,Facebook,Thời trang Nam,321000,0,0.6582,1,Cao
+ORD-001614,2026-05-09 08:27:07,COD,Shopee,Thời trang Nam,344000,1,0.7198,1,Cao
+ORD-001616,2026-05-10 10:01:29,MoMo,TikTok Shop,Điện tử & Phụ kiện,161000,0,0.3916,0,Thấp
+ORD-001618,2026-05-11 11:35:51,COD,TikTok Shop,Thực phẩm & Đồ uống,212000,1,0.654,1,Cao
+ORD-001619,2026-05-12 00:23:02,COD,Website,Điện tử & Phụ kiện,2829000,0,0.3581,0,Thấp
+ORD-001620,2026-05-12 13:10:13,Chuyển khoản,TikTok Shop,Thực phẩm & Đồ uống,466000,0,0.5387,1,Trung bình
+ORD-001621,2026-05-13 01:57:24,MoMo,TikTok Shop,Thực phẩm & Đồ uống,92000,0,0.3336,0,Thấp
+ORD-001623,2026-05-14 03:31:46,Chuyển khoản,TikTok Shop,Mỹ phẩm & Chăm sóc da,676000,0,0.5418,1,Trung bình
+ORD-001624,2026-05-14 16:18:57,COD,Shopee,Mẹ & Bé,817000,0,0.5951,1,Trung bình
+ORD-001625,2026-05-15 05:06:08,COD,Facebook,Điện tử & Phụ kiện,4201000,1,0.4683,0,Trung bình
+ORD-001627,2026-05-16 06:40:30,COD,TikTok Shop,Mẹ & Bé,1698000,0,0.6885,1,Cao
+ORD-001628,2026-05-16 19:27:41,MoMo,Facebook,Thời trang Nữ,378000,0,0.5311,1,Trung bình
+ORD-001629,2026-05-17 08:14:52,ZaloPay,Shopee,Thể thao & Du lịch,908000,0,0.3549,0,Thấp
+ORD-001630,2026-05-17 21:02:03,COD,Mobile App,Thời trang Nam,649000,0,0.6617,1,Cao
+ORD-001631,2026-05-18 09:49:14,MoMo,TikTok Shop,Nhà cửa & Đời sống,1008000,0,0.377,0,Thấp
+ORD-001632,2026-05-18 22:36:25,COD,Shopee,Thực phẩm & Đồ uống,52000,1,0.5079,1,Trung bình
+ORD-001633,2026-05-19 11:23:36,VNPay,Mobile App,Thể thao & Du lịch,660000,0,0.3821,0,Thấp
+ORD-001636,2026-05-21 01:45:09,VNPay,TikTok Shop,Mẹ & Bé,842000,0,0.4424,0,Trung bình
+ORD-001638,2026-05-22 03:19:31,MoMo,Shopee,Thể thao & Du lịch,2282000,0,0.3353,0,Thấp
+ORD-001639,2026-05-22 16:06:42,COD,Shopee,Mẹ & Bé,803000,0,0.5846,1,Trung bình
+ORD-001641,2026-05-23 17:41:04,COD,Shopee,Mỹ phẩm & Chăm sóc da,201000,0,0.6453,1,Trung bình
+ORD-001642,2026-05-24 06:28:15,COD,Shopee,Mẹ & Bé,2100000,1,0.5378,1,Trung bình
+ORD-001643,2026-05-24 19:15:26,COD,Shopee,Thời trang Nam,698000,1,0.6276,1,Trung bình
+ORD-001644,2026-05-25 08:02:37,Chuyển khoản,TikTok Shop,Thể thao & Du lịch,2299000,0,0.4313,0,Trung bình
+ORD-001645,2026-05-25 20:49:48,Chuyển khoản,TikTok Shop,Mẹ & Bé,1130000,1,0.5506,1,Trung bình
+ORD-001646,2026-05-26 09:36:59,COD,Mobile App,Thực phẩm & Đồ uống,552000,0,0.5471,1,Trung bình
+ORD-001647,2026-05-26 22:24:10,MoMo,Shopee,Thời trang Nam,846000,1,0.4971,0,Trung bình
+ORD-001648,2026-05-27 11:11:21,COD,Shopee,Mỹ phẩm & Chăm sóc da,684000,0,0.7243,1,Cao
+ORD-001649,2026-05-27 23:58:32,COD,Shopee,Thực phẩm & Đồ uống,40000,1,0.6304,1,Trung bình
+ORD-001651,2026-05-29 01:32:54,ZaloPay,Website,Thể thao & Du lịch,1482000,1,0.3367,0,Thấp
+ORD-001652,2026-05-29 14:20:05,COD,Shopee,Thời trang Nam,460000,0,0.6128,1,Trung bình
+ORD-001653,2026-05-30 03:07:16,COD,TikTok Shop,Mỹ phẩm & Chăm sóc da,378000,0,0.7391,1,Cao
+ORD-001654,2026-05-30 15:54:27,ZaloPay,TikTok Shop,Nhà cửa & Đời sống,4632000,0,0.4511,0,Trung bình
+ORD-001655,2026-05-31 04:41:38,COD,Facebook,Mỹ phẩm & Chăm sóc da,1029000,0,0.513,1,Trung bình
+ORD-001657,2026-06-01 06:16:00,Chuyển khoản,Mobile App,Thời trang Nữ,496000,0,0.5402,1,Trung bình
+ORD-001659,2026-06-02 07:50:22,Chuyển khoản,TikTok Shop,Thời trang Nam,324000,0,0.4942,0,Trung bình
+ORD-001662,2026-06-03 22:11:55,VNPay,Website,Nhà cửa & Đời sống,280000,0,0.2902,0,Thấp
+ORD-001663,2026-06-04 10:59:06,Chuyển khoản,Shopee,Mẹ & Bé,140000,0,0.4412,0,Trung bình
+ORD-001664,2026-06-04 23:46:17,COD,Mobile App,Nhà cửa & Đời sống,6196000,0,0.5224,1,Trung bình
+ORD-001665,2026-06-05 12:33:28,COD,Facebook,Thể thao & Du lịch,2086000,1,0.5459,1,Trung bình
+ORD-001666,2026-06-06 01:20:39,MoMo,Website,Thời trang Nữ,464000,0,0.4859,0,Trung bình
+ORD-001667,2026-06-06 14:07:51,Chuyển khoản,Shopee,Thể thao & Du lịch,1378000,0,0.2683,0,Thấp
+ORD-001668,2026-06-07 02:55:02,COD,TikTok Shop,Thực phẩm & Đồ uống,387000,0,0.6183,1,Trung bình
+ORD-001670,2026-06-08 04:29:24,MoMo,Mobile App,Điện tử & Phụ kiện,2095000,0,0.3483,0,Thấp
+ORD-001672,2026-06-09 06:03:46,Chuyển khoản,Website,Thời trang Nam,2749000,0,0.5993,1,Trung bình
+ORD-001673,2026-06-09 18:50:57,COD,Mobile App,Thực phẩm & Đồ uống,476000,0,0.6151,1,Trung bình
+ORD-001675,2026-06-10 20:25:19,ZaloPay,Shopee,Thời trang Nam,331000,1,0.4257,0,Trung bình
+ORD-001677,2026-06-11 21:59:41,COD,Shopee,Thực phẩm & Đồ uống,1723000,1,0.6327,1,Trung bình
+ORD-001678,2026-06-12 10:46:52,ZaloPay,Website,Điện tử & Phụ kiện,360000,0,0.3048,0,Thấp
+ORD-001679,2026-06-12 23:34:03,COD,TikTok Shop,Mẹ & Bé,829000,1,0.5135,1,Trung bình
+ORD-001680,2026-06-13 12:21:14,ZaloPay,TikTok Shop,Mẹ & Bé,2170000,0,0.4229,0,Trung bình
+ORD-001681,2026-06-14 01:08:25,COD,TikTok Shop,Thời trang Nam,620000,0,0.7212,1,Cao
+ORD-001683,2026-06-15 02:42:47,MoMo,TikTok Shop,Điện tử & Phụ kiện,12379000,0,0.3184,0,Thấp
+ORD-001684,2026-06-15 15:29:58,Chuyển khoản,Website,Nhà cửa & Đời sống,2022000,0,0.5139,1,Trung bình
+ORD-001685,2026-06-16 04:17:09,Thẻ tín dụng,TikTok Shop,Nhà cửa & Đời sống,1869000,1,0.1405,0,Thấp
+ORD-001686,2026-06-16 17:04:20,COD,TikTok Shop,Mỹ phẩm & Chăm sóc da,1814000,0,0.7282,1,Cao
+ORD-001687,2026-06-17 05:51:31,COD,TikTok Shop,Nhà cửa & Đời sống,2583000,0,0.335,0,Thấp
+ORD-001688,2026-06-17 18:38:42,MoMo,Shopee,Thực phẩm & Đồ uống,298000,0,0.4605,0,Trung bình
+ORD-001689,2026-06-18 07:25:53,COD,Shopee,Thể thao & Du lịch,1169000,0,0.6118,1,Trung bình
+ORD-001690,2026-06-18 20:13:04,Chuyển khoản,TikTok Shop,Thời trang Nam,428000,1,0.5634,1,Trung bình
+ORD-001691,2026-06-19 09:00:15,COD,Shopee,Mỹ phẩm & Chăm sóc da,982000,0,0.6223,1,Trung bình
+ORD-001692,2026-06-19 21:47:26,COD,Website,Thời trang Nữ,650000,0,0.619,1,Trung bình
+ORD-001693,2026-06-20 10:34:37,COD,Shopee,Thể thao & Du lịch,1252000,0,0.4476,0,Trung bình
+ORD-001695,2026-06-21 12:08:59,COD,Mobile App,Thời trang Nam,368000,1,0.7018,1,Cao
+ORD-001697,2026-06-22 13:43:21,Chuyển khoản,Shopee,Điện tử & Phụ kiện,4197000,0,0.3333,0,Thấp
+ORD-001698,2026-06-23 02:30:32,COD,TikTok Shop,Thời trang Nữ,658000,0,0.6509,1,Cao
+ORD-001699,2026-06-23 15:17:43,VNPay,TikTok Shop,Điện tử & Phụ kiện,7020000,0,0.3125,0,Thấp
+ORD-001700,2026-06-24 04:04:54,Chuyển khoản,TikTok Shop,Thời trang Nữ,475000,0,0.6347,1,Trung bình
+ORD-001701,2026-06-24 16:52:05,COD,Shopee,Mẹ & Bé,1661000,0,0.4286,0,Trung bình
+ORD-001703,2026-06-25 18:26:27,COD,Shopee,Thời trang Nữ,527000,0,0.6267,1,Trung bình
+ORD-001704,2026-06-26 07:13:38,MoMo,TikTok Shop,Mỹ phẩm & Chăm sóc da,952000,0,0.5429,1,Trung bình
+ORD-001705,2026-06-26 20:00:49,Chuyển khoản,Website,Thời trang Nữ,780000,1,0.5468,1,Trung bình
+ORD-001707,2026-06-27 21:35:11,ZaloPay,Mobile App,Điện tử & Phụ kiện,3157000,0,0.4507,0,Trung bình
+ORD-001708,2026-06-28 10:22:22,VNPay,Shopee,Điện tử & Phụ kiện,3402000,1,0.2477,0,Thấp
+ORD-001710,2026-06-29 11:56:44,MoMo,Website,Điện tử & Phụ kiện,1062000,0,0.3432,0,Thấp
+ORD-001711,2026-06-30 00:43:55,Thẻ tín dụng,Shopee,Thời trang Nữ,412000,0,0.3139,0,Thấp
+ORD-001712,2026-06-30 13:31:06,Chuyển khoản,Shopee,Điện tử & Phụ kiện,3495000,0,0.3475,0,Thấp
+ORD-001713,2026-07-01 02:18:17,COD,Shopee,Thời trang Nam,376000,1,0.5406,1,Trung bình
+ORD-001714,2026-07-01 15:05:28,MoMo,TikTok Shop,Thể thao & Du lịch,1889000,0,0.3316,0,Thấp
+ORD-001716,2026-07-02 16:39:50,COD,Shopee,Mẹ & Bé,809000,0,0.5748,1,Trung bình
+ORD-001717,2026-07-03 05:27:01,VNPay,Website,Thời trang Nữ,425000,0,0.3797,0,Thấp
+ORD-001718,2026-07-03 18:14:12,COD,Shopee,Thời trang Nam,1362000,1,0.5089,1,Trung bình
+ORD-001720,2026-07-04 19:48:34,COD,Shopee,Thời trang Nam,844000,0,0.5733,1,Trung bình
+ORD-001721,2026-07-05 08:35:45,COD,TikTok Shop,Điện tử & Phụ kiện,385000,0,0.5137,1,Trung bình
+ORD-001722,2026-07-05 21:22:56,VNPay,Shopee,Thực phẩm & Đồ uống,424000,0,0.43,0,Trung bình
+ORD-001724,2026-07-06 22:57:18,VNPay,TikTok Shop,Thực phẩm & Đồ uống,551000,0,0.3624,0,Thấp
+ORD-001725,2026-07-07 11:44:29,MoMo,TikTok Shop,Thời trang Nam,2570000,1,0.5393,1,Trung bình
+ORD-001727,2026-07-08 13:18:51,MoMo,Shopee,Điện tử & Phụ kiện,1684000,0,0.279,0,Thấp
+ORD-001728,2026-07-09 02:06:02,VNPay,Mobile App,Mỹ phẩm & Chăm sóc da,507000,0,0.444,0,Trung bình
+ORD-001729,2026-07-09 14:53:13,VNPay,TikTok Shop,Điện tử & Phụ kiện,2149000,0,0.3099,0,Thấp
+ORD-001730,2026-07-10 03:40:24,COD,TikTok Shop,Thực phẩm & Đồ uống,129000,0,0.6021,1,Trung bình
+ORD-001732,2026-07-11 05:14:46,VNPay,Shopee,Mỹ phẩm & Chăm sóc da,982000,0,0.4937,0,Trung bình
+ORD-001733,2026-07-11 18:01:57,COD,TikTok Shop,Thể thao & Du lịch,745000,1,0.58,1,Trung bình
+ORD-001734,2026-07-12 06:49:09,Chuyển khoản,Shopee,Mỹ phẩm & Chăm sóc da,457000,1,0.5512,1,Trung bình
+ORD-001735,2026-07-12 19:36:20,COD,TikTok Shop,Thể thao & Du lịch,1455000,0,0.5033,1,Trung bình
+ORD-001737,2026-07-13 21:10:42,Chuyển khoản,Website,Thời trang Nữ,384000,0,0.5146,1,Trung bình
+ORD-001739,2026-07-14 22:45:04,COD,TikTok Shop,Thực phẩm & Đồ uống,430000,0,0.6008,1,Trung bình
+ORD-001740,2026-07-15 11:32:15,VNPay,TikTok Shop,Nhà cửa & Đời sống,748000,0,0.348,0,Thấp
+ORD-001741,2026-07-16 00:19:26,MoMo,Shopee,Điện tử & Phụ kiện,2722000,0,0.3388,0,Thấp
+ORD-001742,2026-07-16 13:06:37,COD,Shopee,Thời trang Nữ,1454000,0,0.6715,1,Cao
+ORD-001744,2026-07-17 14:40:59,Chuyển khoản,Shopee,Nhà cửa & Đời sống,418000,0,0.3316,0,Thấp
+ORD-001745,2026-07-18 03:28:10,ZaloPay,Mobile App,Mẹ & Bé,1033000,0,0.3075,0,Thấp
+ORD-001746,2026-07-18 16:15:21,Chuyển khoản,Shopee,Thể thao & Du lịch,776000,1,0.4199,0,Trung bình
+ORD-001747,2026-07-19 05:02:32,VNPay,TikTok Shop,Thực phẩm & Đồ uống,536000,1,0.4289,0,Trung bình
+ORD-001748,2026-07-19 17:49:43,COD,Website,Mẹ & Bé,2672000,0,0.7167,1,Cao
+ORD-001749,2026-07-20 06:36:54,MoMo,TikTok Shop,Thể thao & Du lịch,682000,1,0.3864,0,Thấp
+ORD-001750,2026-07-20 19:24:05,VNPay,Mobile App,Mỹ phẩm & Chăm sóc da,292000,0,0.4608,0,Trung bình
+ORD-001751,2026-07-21 08:11:16,Chuyển khoản,TikTok Shop,Thời trang Nam,1234000,0,0.6304,1,Trung bình
+ORD-001753,2026-07-22 09:45:38,MoMo,Website,Mỹ phẩm & Chăm sóc da,1395000,0,0.6311,1,Trung bình
+ORD-001754,2026-07-22 22:32:49,MoMo,Website,Mỹ phẩm & Chăm sóc da,1156000,0,0.5107,1,Trung bình
+ORD-001755,2026-07-23 11:20:00,COD,Shopee,Nhà cửa & Đời sống,1566000,0,0.3954,0,Thấp
+ORD-001756,2026-07-24 00:07:11,COD,Shopee,Nhà cửa & Đời sống,705000,0,0.4846,0,Trung bình
+ORD-001757,2026-07-24 12:54:22,ZaloPay,TikTok Shop,Thời trang Nam,212000,0,0.5621,1,Trung bình
+ORD-001758,2026-07-25 01:41:33,Chuyển khoản,Shopee,Mẹ & Bé,1038000,0,0.4379,0,Trung bình
+ORD-001760,2026-07-26 03:15:55,ZaloPay,Shopee,Thực phẩm & Đồ uống,401000,0,0.365,0,Thấp
+ORD-001761,2026-07-26 16:03:06,COD,Shopee,Thực phẩm & Đồ uống,511000,1,0.5686,1,Trung bình
+ORD-001762,2026-07-27 04:50:17,MoMo,Shopee,Điện tử & Phụ kiện,6081000,0,0.3299,0,Thấp
+ORD-001763,2026-07-27 17:37:28,COD,Mobile App,Thời trang Nam,611000,1,0.7432,1,Cao
+ORD-001764,2026-07-28 06:24:39,MoMo,Mobile App,Thể thao & Du lịch,417000,0,0.3525,0,Thấp
+ORD-001765,2026-07-28 19:11:50,COD,TikTok Shop,Điện tử & Phụ kiện,2087000,0,0.5412,1,Trung bình
+ORD-001766,2026-07-29 07:59:01,MoMo,TikTok Shop,Thời trang Nữ,1100000,1,0.6568,1,Cao
+ORD-001767,2026-07-29 20:46:12,ZaloPay,Shopee,Mỹ phẩm & Chăm sóc da,2104000,0,0.4889,0,Trung bình
+ORD-001768,2026-07-30 09:33:23,COD,Mobile App,Thể thao & Du lịch,1606000,0,0.4862,0,Trung bình
+ORD-001769,2026-07-30 22:20:34,MoMo,TikTok Shop,Thời trang Nam,1619000,0,0.3788,0,Thấp
+ORD-001770,2026-07-31 11:07:45,Chuyển khoản,TikTok Shop,Điện tử & Phụ kiện,3442000,1,0.2968,0,Thấp
+ORD-001771,2026-07-31 23:54:56,MoMo,Facebook,Thời trang Nam,134000,1,0.5409,1,Trung bình
+ORD-001772,2026-08-01 12:42:07,MoMo,Website,Mỹ phẩm & Chăm sóc da,471000,0,0.5337,1,Trung bình
+ORD-001773,2026-08-02 01:29:18,MoMo,TikTok Shop,Thực phẩm & Đồ uống,123000,0,0.4393,0,Trung bình
+ORD-001774,2026-08-02 14:16:29,ZaloPay,TikTok Shop,Thực phẩm & Đồ uống,216000,0,0.5277,1,Trung bình
+ORD-001775,2026-08-03 03:03:40,COD,Shopee,Thời trang Nữ,578000,0,0.5335,1,Trung bình
+ORD-001776,2026-08-03 15:50:51,VNPay,Mobile App,Mỹ phẩm & Chăm sóc da,99000,1,0.6616,1,Cao
+ORD-001779,2026-08-05 06:12:24,Chuyển khoản,Facebook,Mẹ & Bé,744000,0,0.5157,1,Trung bình
+ORD-001781,2026-08-06 07:46:46,COD,Shopee,Thực phẩm & Đồ uống,1583000,0,0.6312,1,Trung bình
+ORD-001782,2026-08-06 20:33:57,Chuyển khoản,Shopee,Nhà cửa & Đời sống,2132000,0,0.3914,0,Thấp
+ORD-001786,2026-08-08 23:42:41,COD,TikTok Shop,Thời trang Nam,409000,0,0.6262,1,Trung bình
+ORD-001787,2026-08-09 12:29:52,MoMo,Shopee,Điện tử & Phụ kiện,7966000,0,0.3495,0,Thấp
+ORD-001788,2026-08-10 01:17:03,VNPay,TikTok Shop,Mẹ & Bé,904000,1,0.4816,0,Trung bình
+ORD-001790,2026-08-11 02:51:25,MoMo,Shopee,Thời trang Nữ,471000,1,0.4742,0,Trung bình
+ORD-001791,2026-08-11 15:38:36,COD,Website,Thực phẩm & Đồ uống,343000,0,0.4897,0,Trung bình
+ORD-001792,2026-08-12 04:25:47,MoMo,Shopee,Thời trang Nam,1158000,0,0.5292,1,Trung bình
+ORD-001793,2026-08-12 17:12:58,ZaloPay,TikTok Shop,Thực phẩm & Đồ uống,532000,1,0.3563,0,Thấp
+ORD-001794,2026-08-13 06:00:09,Chuyển khoản,Shopee,Mẹ & Bé,1336000,0,0.4957,0,Trung bình
+ORD-001795,2026-08-13 18:47:20,VNPay,TikTok Shop,Nhà cửa & Đời sống,230000,0,0.3711,0,Thấp
+ORD-001796,2026-08-14 07:34:31,MoMo,Shopee,Thời trang Nữ,667000,0,0.3714,0,Thấp
+ORD-001797,2026-08-14 20:21:42,MoMo,Shopee,Mẹ & Bé,1804000,0,0.4645,0,Trung bình
+ORD-001798,2026-08-15 09:08:53,COD,Shopee,Thể thao & Du lịch,422000,0,0.5552,1,Trung bình
+ORD-001799,2026-08-15 21:56:04,VNPay,Website,Mẹ & Bé,800000,0,0.3717,0,Thấp
+ORD-001800,2026-08-16 10:43:15,COD,Shopee,Nhà cửa & Đời sống,3393000,1,0.5036,1,Trung bình
+ORD-001801,2026-08-16 23:30:27,MoMo,TikTok Shop,Mẹ & Bé,827000,0,0.4473,0,Trung bình
+ORD-001802,2026-08-17 12:17:38,COD,Shopee,Nhà cửa & Đời sống,5903000,1,0.5538,1,Trung bình
+ORD-001803,2026-08-18 01:04:49,COD,Shopee,Mẹ & Bé,1380000,0,0.5058,1,Trung bình
+ORD-001804,2026-08-18 13:52:00,MoMo,Facebook,Nhà cửa & Đời sống,135000,0,0.3793,0,Thấp
+ORD-001806,2026-08-19 15:26:22,ZaloPay,TikTok Shop,Nhà cửa & Đời sống,1066000,0,0.3256,0,Thấp
+ORD-001808,2026-08-20 17:00:44,COD,Shopee,Nhà cửa & Đời sống,458000,0,0.4281,0,Trung bình
+ORD-001809,2026-08-21 05:47:55,COD,Shopee,Thời trang Nữ,541000,1,0.6211,1,Trung bình
+ORD-001810,2026-08-21 18:35:06,COD,Shopee,Mẹ & Bé,1234000,0,0.6021,1,Trung bình
+ORD-001811,2026-08-22 07:22:17,VNPay,TikTok Shop,Thể thao & Du lịch,1865000,0,0.3072,0,Thấp
+ORD-001812,2026-08-22 20:09:28,MoMo,Shopee,Mẹ & Bé,1683000,0,0.4212,0,Trung bình
+ORD-001813,2026-08-23 08:56:39,Chuyển khoản,Shopee,Thời trang Nữ,591000,1,0.5419,1,Trung bình
+ORD-001814,2026-08-23 21:43:50,COD,Shopee,Thể thao & Du lịch,933000,0,0.4393,0,Trung bình
+ORD-001815,2026-08-24 10:31:01,VNPay,TikTok Shop,Thể thao & Du lịch,1813000,0,0.2155,0,Thấp
+ORD-001817,2026-08-25 12:05:23,MoMo,TikTok Shop,Mẹ & Bé,1694000,0,0.5234,1,Trung bình
+ORD-001819,2026-08-26 13:39:45,COD,TikTok Shop,Mẹ & Bé,1757000,0,0.6071,1,Trung bình
+ORD-001820,2026-08-27 02:26:56,Thẻ tín dụng,TikTok Shop,Thời trang Nữ,678000,0,0.3506,0,Thấp
+ORD-001821,2026-08-27 15:14:07,MoMo,Shopee,Nhà cửa & Đời sống,1893000,0,0.3376,0,Thấp
+ORD-001822,2026-08-28 04:01:18,MoMo,TikTok Shop,Điện tử & Phụ kiện,3283000,0,0.3016,0,Thấp
+ORD-001823,2026-08-28 16:48:29,COD,Shopee,Mẹ & Bé,629000,1,0.5378,1,Trung bình
+ORD-001824,2026-08-29 05:35:40,VNPay,Shopee,Mẹ & Bé,131000,1,0.3918,0,Thấp
+ORD-001825,2026-08-29 18:22:51,Chuyển khoản,Website,Thực phẩm & Đồ uống,840000,0,0.4492,0,Trung bình
+ORD-001826,2026-08-30 07:10:02,COD,Shopee,Mỹ phẩm & Chăm sóc da,1178000,0,0.67,1,Cao
+ORD-001827,2026-08-30 19:57:13,COD,Mobile App,Mỹ phẩm & Chăm sóc da,851000,0,0.6997,1,Cao
+ORD-001828,2026-08-31 08:44:24,COD,Mobile App,Thực phẩm & Đồ uống,489000,0,0.5959,1,Trung bình
+ORD-001829,2026-08-31 21:31:35,COD,TikTok Shop,Mỹ phẩm & Chăm sóc da,684000,0,0.7251,1,Cao
+ORD-001830,2026-09-01 10:18:46,MoMo,TikTok Shop,Mẹ & Bé,1946000,1,0.5199,1,Trung bình
+ORD-001831,2026-09-01 23:05:57,Chuyển khoản,Shopee,Thời trang Nam,2504000,0,0.6228,1,Trung bình
+ORD-001832,2026-09-02 11:53:08,Chuyển khoản,Shopee,Mỹ phẩm & Chăm sóc da,166000,0,0.4938,0,Trung bình
+ORD-001833,2026-09-03 00:40:19,VNPay,TikTok Shop,Thời trang Nữ,1428000,1,0.5162,1,Trung bình
+ORD-001834,2026-09-03 13:27:30,MoMo,Shopee,Thời trang Nam,934000,0,0.4956,0,Trung bình
+ORD-001835,2026-09-04 02:14:41,Chuyển khoản,TikTok Shop,Mẹ & Bé,1459000,0,0.5028,1,Trung bình
+ORD-001836,2026-09-04 15:01:52,MoMo,Shopee,Thời trang Nữ,404000,1,0.4884,0,Trung bình
+ORD-001837,2026-09-05 03:49:03,COD,TikTok Shop,Thể thao & Du lịch,1214000,0,0.5045,1,Trung bình
+ORD-001838,2026-09-05 16:36:14,COD,Website,Thực phẩm & Đồ uống,906000,1,0.5858,1,Trung bình
+ORD-001839,2026-09-06 05:23:25,COD,Shopee,Thực phẩm & Đồ uống,72000,0,0.6499,1,Trung bình
+ORD-001840,2026-09-06 18:10:36,MoMo,TikTok Shop,Thời trang Nam,677000,0,0.5425,1,Trung bình
+ORD-001841,2026-09-07 06:57:47,COD,Mobile App,Thể thao & Du lịch,137000,0,0.4388,0,Trung bình
+ORD-001842,2026-09-07 19:44:58,MoMo,Facebook,Thể thao & Du lịch,408000,0,0.3349,0,Thấp
+ORD-001843,2026-09-08 08:32:09,Thẻ tín dụng,Shopee,Nhà cửa & Đời sống,2011000,0,0.1657,0,Thấp
+ORD-001844,2026-09-08 21:19:20,Chuyển khoản,Shopee,Điện tử & Phụ kiện,133000,0,0.3432,0,Thấp
+ORD-001845,2026-09-09 10:06:31,MoMo,Mobile App,Thực phẩm & Đồ uống,515000,0,0.4715,0,Trung bình
+ORD-001846,2026-09-09 22:53:42,VNPay,Shopee,Điện tử & Phụ kiện,2507000,0,0.2105,0,Thấp
+ORD-001847,2026-09-10 11:40:53,COD,TikTok Shop,Thời trang Nữ,434000,0,0.8016,1,Cao
+ORD-001848,2026-09-11 00:28:04,ZaloPay,Mobile App,Thực phẩm & Đồ uống,468000,0,0.4587,0,Trung bình
+ORD-001849,2026-09-11 13:15:15,VNPay,Shopee,Điện tử & Phụ kiện,3198000,0,0.2171,0,Thấp
+ORD-001850,2026-09-12 02:02:26,VNPay,Shopee,Thời trang Nữ,95000,0,0.4966,0,Trung bình
+ORD-001851,2026-09-12 14:49:37,COD,Website,Thể thao & Du lịch,740000,0,0.5163,1,Trung bình
+ORD-001852,2026-09-13 03:36:48,Chuyển khoản,TikTok Shop,Điện tử & Phụ kiện,5531000,0,0.3678,0,Thấp
+ORD-001853,2026-09-13 16:23:59,COD,Website,Thời trang Nam,620000,0,0.6186,1,Trung bình
+ORD-001854,2026-09-14 05:11:10,Thẻ tín dụng,Website,Thời trang Nữ,1170000,0,0.3272,0,Thấp
+ORD-001855,2026-09-14 17:58:21,COD,TikTok Shop,Thời trang Nam,570000,0,0.6597,1,Cao
+ORD-001857,2026-09-15 19:32:43,COD,Shopee,Thời trang Nam,1329000,1,0.6469,1,Trung bình
+ORD-001858,2026-09-16 08:19:54,Chuyển khoản,Shopee,Điện tử & Phụ kiện,3539000,0,0.3926,0,Thấp
+ORD-001860,2026-09-17 09:54:16,COD,TikTok Shop,Mỹ phẩm & Chăm sóc da,221000,0,0.6945,1,Cao
+ORD-001861,2026-09-17 22:41:27,MoMo,Shopee,Điện tử & Phụ kiện,3199000,0,0.3311,0,Thấp
+ORD-001865,2026-09-20 01:50:11,COD,TikTok Shop,Thời trang Nam,323000,1,0.6235,1,Trung bình
+ORD-001866,2026-09-20 14:37:22,COD,Website,Thời trang Nam,1308000,0,0.6364,1,Trung bình
+ORD-001867,2026-09-21 03:24:34,Thẻ tín dụng,Mobile App,Điện tử & Phụ kiện,4036000,0,0.1644,0,Thấp
+ORD-001868,2026-09-21 16:11:45,Thẻ tín dụng,Shopee,Mẹ & Bé,1423000,0,0.2117,0,Thấp
+ORD-001870,2026-09-22 17:46:07,VNPay,Shopee,Mỹ phẩm & Chăm sóc da,248000,0,0.3383,0,Thấp
+ORD-001871,2026-09-23 06:33:18,Chuyển khoản,Shopee,Thực phẩm & Đồ uống,222000,0,0.6491,1,Trung bình
+ORD-001872,2026-09-23 19:20:29,Chuyển khoản,Mobile App,Thời trang Nữ,316000,1,0.5649,1,Trung bình
+ORD-001873,2026-09-24 08:07:40,Chuyển khoản,Shopee,Thể thao & Du lịch,2031000,0,0.3485,0,Thấp
+ORD-001874,2026-09-24 20:54:51,MoMo,Shopee,Thể thao & Du lịch,175000,0,0.2722,0,Thấp
+ORD-001875,2026-09-25 09:42:02,COD,Shopee,Thời trang Nữ,679000,0,0.6247,1,Trung bình
+ORD-001876,2026-09-25 22:29:13,Chuyển khoản,TikTok Shop,Nhà cửa & Đời sống,2007000,0,0.408,0,Trung bình
+ORD-001877,2026-09-26 11:16:24,COD,Shopee,Thời trang Nữ,196000,0,0.7076,1,Cao
+ORD-001879,2026-09-27 12:50:46,COD,Website,Thực phẩm & Đồ uống,353000,0,0.5864,1,Trung bình
+ORD-001880,2026-09-28 01:37:57,Chuyển khoản,Facebook,Mỹ phẩm & Chăm sóc da,857000,0,0.4049,0,Trung bình
+ORD-001881,2026-09-28 14:25:08,MoMo,TikTok Shop,Nhà cửa & Đời sống,697000,0,0.4132,0,Trung bình
+ORD-001882,2026-09-29 03:12:19,COD,Shopee,Thực phẩm & Đồ uống,94000,0,0.6146,1,Trung bình
+ORD-001883,2026-09-29 15:59:30,COD,Shopee,Mỹ phẩm & Chăm sóc da,469000,0,0.6654,1,Cao
+ORD-001884,2026-09-30 04:46:41,COD,TikTok Shop,Điện tử & Phụ kiện,2931000,0,0.5312,1,Trung bình
+ORD-001885,2026-09-30 17:33:52,ZaloPay,Shopee,Nhà cửa & Đời sống,1957000,0,0.3217,0,Thấp
+ORD-001887,2026-10-01 19:08:14,Chuyển khoản,Mobile App,Mỹ phẩm & Chăm sóc da,415000,1,0.6254,1,Trung bình
+ORD-001889,2026-10-02 20:42:36,MoMo,TikTok Shop,Thời trang Nam,645000,1,0.5755,1,Trung bình
+ORD-001890,2026-10-03 09:29:47,COD,Website,Thực phẩm & Đồ uống,449000,1,0.557,1,Trung bình
+ORD-001891,2026-10-03 22:16:58,MoMo,Shopee,Thực phẩm & Đồ uống,613000,1,0.4088,0,Trung bình
+ORD-001892,2026-10-04 11:04:09,VNPay,Website,Nhà cửa & Đời sống,1417000,0,0.3219,0,Thấp
+ORD-001893,2026-10-04 23:51:20,COD,Shopee,Thực phẩm & Đồ uống,1119000,1,0.5887,1,Trung bình
+ORD-001894,2026-10-05 12:38:31,COD,Shopee,Thời trang Nam,668000,0,0.6113,1,Trung bình
+ORD-001895,2026-10-06 01:25:42,MoMo,Shopee,Thời trang Nam,466000,0,0.4708,0,Trung bình
+ORD-001897,2026-10-07 03:00:04,Chuyển khoản,Shopee,Nhà cửa & Đời sống,103000,0,0.3719,0,Thấp
+ORD-001898,2026-10-07 15:47:15,VNPay,Website,Thể thao & Du lịch,1930000,0,0.2744,0,Thấp
+ORD-001899,2026-10-08 04:34:26,COD,TikTok Shop,Điện tử & Phụ kiện,1371000,0,0.5856,1,Trung bình
+ORD-001900,2026-10-08 17:21:37,MoMo,TikTok Shop,Thời trang Nam,2788000,0,0.5571,1,Trung bình
+ORD-001902,2026-10-09 18:55:59,COD,TikTok Shop,Thời trang Nam,677000,1,0.622,1,Trung bình
+ORD-001904,2026-10-10 20:30:21,MoMo,Website,Thể thao & Du lịch,573000,0,0.2993,0,Thấp
+ORD-001905,2026-10-11 09:17:32,COD,Shopee,Thời trang Nữ,547000,0,0.6268,1,Trung bình
+ORD-001906,2026-10-11 22:04:43,Chuyển khoản,Mobile App,Thực phẩm & Đồ uống,390000,0,0.5218,1,Trung bình
+ORD-001907,2026-10-12 10:51:54,COD,TikTok Shop,Nhà cửa & Đời sống,813000,0,0.635,1,Trung bình
+ORD-001908,2026-10-12 23:39:05,COD,Shopee,Thời trang Nữ,1186000,0,0.6002,1,Trung bình
+ORD-001909,2026-10-13 12:26:16,COD,Shopee,Thời trang Nam,2653000,0,0.6487,1,Trung bình
+ORD-001910,2026-10-14 01:13:27,Chuyển khoản,Shopee,Thể thao & Du lịch,1060000,0,0.4473,0,Trung bình
+ORD-001911,2026-10-14 14:00:38,COD,Website,Mỹ phẩm & Chăm sóc da,618000,1,0.8029,1,Cao
+ORD-001912,2026-10-15 02:47:49,VNPay,TikTok Shop,Thực phẩm & Đồ uống,391000,0,0.4918,0,Trung bình
+ORD-001913,2026-10-15 15:35:00,COD,Facebook,Thời trang Nữ,414000,1,0.5557,1,Trung bình
+ORD-001914,2026-10-16 04:22:11,COD,Website,Thể thao & Du lịch,978000,0,0.4571,0,Trung bình
+ORD-001915,2026-10-16 17:09:22,COD,Website,Mỹ phẩm & Chăm sóc da,651000,1,0.6584,1,Cao
+ORD-001916,2026-10-17 05:56:33,VNPay,TikTok Shop,Điện tử & Phụ kiện,1006000,0,0.2941,0,Thấp
+ORD-001917,2026-10-17 18:43:44,COD,TikTok Shop,Thực phẩm & Đồ uống,366000,0,0.5871,1,Trung bình
+ORD-001918,2026-10-18 07:30:55,Thẻ tín dụng,Shopee,Mỹ phẩm & Chăm sóc da,677000,0,0.258,0,Thấp
+ORD-001919,2026-10-18 20:18:06,MoMo,TikTok Shop,Thời trang Nữ,540000,1,0.5189,1,Trung bình
+ORD-001920,2026-10-19 09:05:17,MoMo,Shopee,Mỹ phẩm & Chăm sóc da,2198000,0,0.5786,1,Trung bình
+ORD-001921,2026-10-19 21:52:28,COD,Shopee,Mẹ & Bé,868000,0,0.6669,1,Cao
+ORD-001922,2026-10-20 10:39:39,COD,Shopee,Mẹ & Bé,215000,1,0.5797,1,Trung bình
+ORD-001923,2026-10-20 23:26:50,COD,TikTok Shop,Mỹ phẩm & Chăm sóc da,851000,0,0.716,1,Cao
+ORD-001924,2026-10-21 12:14:01,MoMo,Website,Thực phẩm & Đồ uống,501000,0,0.4655,0,Trung bình
+ORD-001925,2026-10-22 01:01:12,Thẻ tín dụng,Shopee,Thực phẩm & Đồ uống,480000,0,0.1862,0,Thấp
+ORD-001926,2026-10-22 13:48:23,COD,Facebook,Mỹ phẩm & Chăm sóc da,1170000,0,0.6616,1,Cao
+ORD-001928,2026-10-23 15:22:45,COD,TikTok Shop,Điện tử & Phụ kiện,3103000,0,0.4977,0,Trung bình
+ORD-001929,2026-10-24 04:09:56,MoMo,TikTok Shop,Thời trang Nam,882000,1,0.4359,0,Trung bình
+ORD-001930,2026-10-24 16:57:07,VNPay,TikTok Shop,Thể thao & Du lịch,532000,0,0.3014,0,Thấp
+ORD-001931,2026-10-25 05:44:18,VNPay,Shopee,Thời trang Nữ,670000,0,0.4391,0,Trung bình
+ORD-001932,2026-10-25 18:31:29,COD,Shopee,Thể thao & Du lịch,525000,0,0.5959,1,Trung bình
+ORD-001933,2026-10-26 07:18:40,Chuyển khoản,TikTok Shop,Thực phẩm & Đồ uống,427000,0,0.4929,0,Trung bình
+ORD-001934,2026-10-26 20:05:52,VNPay,Shopee,Thực phẩm & Đồ uống,391000,0,0.3683,0,Thấp
+ORD-001935,2026-10-27 08:53:03,VNPay,Facebook,Nhà cửa & Đời sống,1174000,0,0.2563,0,Thấp
+ORD-001936,2026-10-27 21:40:14,ZaloPay,TikTok Shop,Mỹ phẩm & Chăm sóc da,143000,0,0.6156,1,Trung bình
+ORD-001937,2026-10-28 10:27:25,COD,Website,Thực phẩm & Đồ uống,1166000,0,0.5397,1,Trung bình
+ORD-001938,2026-10-28 23:14:36,Chuyển khoản,Facebook,Nhà cửa & Đời sống,159000,1,0.3339,0,Thấp
+ORD-001939,2026-10-29 12:01:47,COD,Mobile App,Thể thao & Du lịch,4331000,0,0.4557,0,Trung bình
+ORD-001940,2026-10-30 00:48:58,MoMo,Mobile App,Nhà cửa & Đời sống,1432000,0,0.4421,0,Trung bình
+ORD-001941,2026-10-30 13:36:09,COD,Shopee,Điện tử & Phụ kiện,3780000,1,0.4454,0,Trung bình
+ORD-001942,2026-10-31 02:23:20,COD,Shopee,Thực phẩm & Đồ uống,431000,0,0.4744,0,Trung bình
+ORD-001943,2026-10-31 15:10:31,Chuyển khoản,Shopee,Mẹ & Bé,854000,0,0.5142,1,Trung bình
+ORD-001944,2026-11-01 03:57:42,COD,Mobile App,Mỹ phẩm & Chăm sóc da,332000,0,0.7045,1,Cao
+ORD-001945,2026-11-01 16:44:53,COD,Shopee,Thực phẩm & Đồ uống,425000,0,0.5595,1,Trung bình
+ORD-001947,2026-11-02 18:19:15,COD,Shopee,Thời trang Nữ,320000,0,0.6873,1,Cao
+ORD-001948,2026-11-03 07:06:26,COD,Mobile App,Điện tử & Phụ kiện,1091000,0,0.4604,0,Trung bình
+ORD-001950,2026-11-04 08:40:48,COD,Mobile App,Thể thao & Du lịch,1615000,0,0.3971,0,Thấp
+ORD-001951,2026-11-04 21:27:59,MoMo,Shopee,Thực phẩm & Đồ uống,568000,0,0.456,0,Trung bình
+ORD-001952,2026-11-05 10:15:10,Thẻ tín dụng,TikTok Shop,Thời trang Nữ,743000,0,0.401,0,Trung bình
+ORD-001953,2026-11-05 23:02:21,MoMo,TikTok Shop,Điện tử & Phụ kiện,4306000,0,0.3329,0,Thấp
+ORD-001954,2026-11-06 11:49:32,COD,Facebook,Điện tử & Phụ kiện,1779000,0,0.4807,0,Trung bình
+ORD-001955,2026-11-07 00:36:43,MoMo,Shopee,Điện tử & Phụ kiện,462000,0,0.2616,0,Thấp
+ORD-001956,2026-11-07 13:23:54,Chuyển khoản,TikTok Shop,Thời trang Nam,348000,0,0.5614,1,Trung bình
+ORD-001958,2026-11-08 14:58:16,COD,Website,Thời trang Nam,929000,0,0.6533,1,Cao
+ORD-001959,2026-11-09 03:45:27,COD,Shopee,Nhà cửa & Đời sống,676000,1,0.4713,0,Trung bình
+ORD-001960,2026-11-09 16:32:38,VNPay,TikTok Shop,Thời trang Nam,863000,0,0.4404,0,Trung bình
+ORD-001961,2026-11-10 05:19:49,COD,TikTok Shop,Thực phẩm & Đồ uống,778000,0,0.5845,1,Trung bình
+ORD-001962,2026-11-10 18:07:00,COD,TikTok Shop,Thực phẩm & Đồ uống,160000,0,0.4638,0,Trung bình
+ORD-001964,2026-11-11 19:41:22,COD,Mobile App,Nhà cửa & Đời sống,2557000,0,0.5651,1,Trung bình
+ORD-001965,2026-11-12 08:28:33,COD,TikTok Shop,Điện tử & Phụ kiện,3179000,0,0.4793,0,Trung bình
+ORD-001966,2026-11-12 21:15:44,COD,TikTok Shop,Điện tử & Phụ kiện,2785000,1,0.4768,0,Trung bình
+ORD-001967,2026-11-13 10:02:55,Chuyển khoản,Mobile App,Thể thao & Du lịch,1315000,0,0.4323,0,Trung bình
+ORD-001968,2026-11-13 22:50:06,Chuyển khoản,Shopee,Thể thao & Du lịch,1620000,0,0.1752,0,Thấp
+ORD-001969,2026-11-14 11:37:17,COD,TikTok Shop,Mỹ phẩm & Chăm sóc da,803000,0,0.7515,1,Cao
+ORD-001970,2026-11-15 00:24:28,Thẻ tín dụng,TikTok Shop,Thực phẩm & Đồ uống,283000,0,0.3915,0,Thấp
+ORD-001973,2026-11-16 14:46:01,Chuyển khoản,Mobile App,Thời trang Nam,836000,1,0.544,1,Trung bình
+ORD-001974,2026-11-17 03:33:12,COD,TikTok Shop,Nhà cửa & Đời sống,1306000,0,0.5376,1,Trung bình
+ORD-001975,2026-11-17 16:20:23,Chuyển khoản,Mobile App,Mỹ phẩm & Chăm sóc da,457000,0,0.611,1,Trung bình
+ORD-001976,2026-11-18 05:07:34,COD,Mobile App,Thời trang Nữ,1275000,0,0.6031,1,Trung bình
+ORD-001977,2026-11-18 17:54:45,MoMo,Shopee,Mẹ & Bé,206000,0,0.5597,1,Trung bình
+ORD-001978,2026-11-19 06:41:56,VNPay,Mobile App,Thời trang Nam,1524000,0,0.4933,0,Trung bình
+ORD-001979,2026-11-19 19:29:07,Chuyển khoản,Mobile App,Mỹ phẩm & Chăm sóc da,2110000,1,0.6538,1,Cao
+ORD-001980,2026-11-20 08:16:18,COD,Facebook,Mỹ phẩm & Chăm sóc da,1496000,1,0.7319,1,Cao
+ORD-001981,2026-11-20 21:03:29,COD,Shopee,Nhà cửa & Đời sống,2076000,0,0.4887,0,Trung bình
+ORD-001982,2026-11-21 09:50:40,MoMo,TikTok Shop,Nhà cửa & Đời sống,1788000,0,0.454,0,Trung bình
+ORD-001983,2026-11-21 22:37:51,COD,TikTok Shop,Mỹ phẩm & Chăm sóc da,1313000,1,0.7145,1,Cao
+ORD-001984,2026-11-22 11:25:02,MoMo,TikTok Shop,Mẹ & Bé,251000,1,0.4665,0,Trung bình
+ORD-001985,2026-11-23 00:12:13,COD,Mobile App,Điện tử & Phụ kiện,5582000,1,0.3566,0,Thấp
+ORD-001986,2026-11-23 12:59:24,COD,Website,Điện tử & Phụ kiện,1521000,1,0.4172,0,Trung bình
+ORD-001987,2026-11-24 01:46:35,MoMo,Website,Thực phẩm & Đồ uống,573000,0,0.3982,0,Thấp
+ORD-001988,2026-11-24 14:33:46,COD,TikTok Shop,Điện tử & Phụ kiện,1324000,0,0.4284,0,Trung bình
+ORD-001989,2026-11-25 03:20:57,Chuyển khoản,TikTok Shop,Mỹ phẩm & Chăm sóc da,1506000,0,0.666,1,Cao
+ORD-001990,2026-11-25 16:08:08,Chuyển khoản,TikTok Shop,Thời trang Nữ,244000,0,0.5991,1,Trung bình
+ORD-001991,2026-11-26 04:55:19,VNPay,Website,Thời trang Nữ,670000,0,0.395,0,Thấp
+ORD-001995,2026-11-28 08:04:03,MoMo,TikTok Shop,Thời trang Nữ,1355000,0,0.5838,1,Trung bình
+ORD-001996,2026-11-28 20:51:14,Thẻ tín dụng,Shopee,Thời trang Nam,478000,0,0.3169,0,Thấp
+ORD-001997,2026-11-29 09:38:25,MoMo,Shopee,Mẹ & Bé,349000,0,0.3584,0,Thấp
+ORD-001999,2026-11-30 11:12:47,MoMo,Mobile App,Thể thao & Du lịch,2096000,0,0.2986,0,Thấp
+ORD-002000,2026-11-30 23:59:59,COD,TikTok Shop,Thời trang Nam,720000,0,0.6567,1,Cao

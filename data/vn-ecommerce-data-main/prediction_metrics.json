@@ -1,0 +1,45 @@
+{
+  "total_delivered_orders": 1600,
+  "total_returned_orders": 409,
+  "return_rate_pct": 25.56,
+  "train_size": 1174,
+  "test_size": 426,
+  "split_date": "2026-03-01",
+  "accuracy": 0.5704,
+  "precision": 0.285,
+  "recall": 0.6277,
+  "f1_score": 0.392,
+  "roc_auc": 0.6068,
+  "confusion_matrix": {
+    "tp": 59,
+    "fp": 148,
+    "tn": 184,
+    "fn": 35
+  },
+  "top_risk_factors": [
+    {
+      "feature": "payment_method_COD",
+      "weight": 0.21555518917066613
+    },
+    {
+      "feature": "category_Mỹ phẩm & Chăm sóc da",
+      "weight": 0.15978269618340668
+    },
+    {
+      "feature": "category_Thời trang Nữ",
+      "weight": 0.11874415213102132
+    },
+    {
+      "feature": "quantity",
+      "weight": 0.09847369994037686
+    },
+    {
+      "feature": "category_Thời trang Nam",
+      "weight": 0.09204085042134331
+    },
+    {
+      "feature": "discount_rate",
+      "weight": 0.09087169602541564
+    }
+  ]
+}
